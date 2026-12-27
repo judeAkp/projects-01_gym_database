@@ -172,4 +172,4 @@ The README is what a recruiter actually reads. Explain one design decision you m
 - [x] 5. 10 report queries (reviewed)
 - [x] 6. View, function, procedures and trigger (reviewed)
 - [x] 7. Indexes, with before/after numbers
-- [ ] 8. On GitHub with a README
+- [x] 8. On GitHub with a README
